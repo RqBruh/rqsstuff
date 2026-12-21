@@ -61,6 +61,10 @@
   <a href = "gallery.html">Галерея</a>
 </div>
    <br>
+   <button onclick="showTable('t1')">Арты</button>
+   <button onclick="showTable('t3')">Фотки</button>
+
+   <div id="t1">
    <table border = "3">
       <tbody>
          <tr>
@@ -121,5 +125,19 @@
          </tr>
       </tbody>
    </table>
+   </div>
+
+   <div id="t3" style="display:none">
+
+   </div>
+
+   <script>
+     function showTable(id) {
+     document.querySelectorAll('#t1, #t3').forEach(function (el) {
+     el.style.display = 'none';
+     });
+     document.getElementById(id).style.display = 'block';
+     }
+   </script>
 </center>
 </body>
