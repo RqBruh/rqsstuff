@@ -53,11 +53,19 @@
         <button type="button" class="nazad" onclick="window.location.href='index.html'">назаД</button>
       </div>
       <center>
-        <div class = "videos">
-          <a href = "s">
-            <img src = "img/Снимок экрана 2026-12-22 144842.png" width = "177" height = "132">
-          </a>
-        </div>
+       <script>
+         window.RufflePlayer = window.RufflePlayer || {};
+         window.RufflePlayer.config = {
+         autoplay: "on",
+         unmuteOverlay: "hidden"
+         };
+       </script>
+       <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+        
+       <object width="425" height="344">
+       <param name="movie" value="img/flesheggs1.swf">
+       <embed src="img/flesheggs1.swf">
+       </object>
       </center>
   </body>
 </html>
