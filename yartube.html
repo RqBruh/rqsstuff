@@ -53,16 +53,12 @@
         <button type="button" class="nazad" onclick="window.location.href='index.html'">назаД</button>
       </div>
       <center>
-       <script>
-         window.RufflePlayer = window.RufflePlayer || {};
-         window.RufflePlayer.config = {
-         autoplay: "on",
-         unmuteOverlay: "hidden"
-         };
-       </script>
-       <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
-        
-       <ruffle-embed src="img/flesheggs1.swf"></ruffle-embed>
+        <div class="player">
+          <video id="myvideo" src="img/Fsor - ужасный и аморальный сталкер ИЛИ бот от неизвестного издателя_.mp4" poster="img/fsor.webp"></video>
+          <button onclick="document.getElementById('myvideo').play()">Играть</button>
+          <button onclick="document.getElementById('myvideo').pause()">Пауза</button>
+          <button onclick="document.getElementById('myvideo').muted = !document.getElementById('myvideo').muted">Звук</button>
+        </div>
       </center>
   </body>
 </html>
